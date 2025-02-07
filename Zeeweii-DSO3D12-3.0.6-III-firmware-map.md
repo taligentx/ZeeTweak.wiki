@@ -1,3 +1,69 @@
+| Offset (Hex) | Size  | Notes |
+|-------------|------|-------|
+| 0x000000-0x00003F | 64 | fls: image0 header |
+| 0x000040 |  | fls: image0 body start |
+| 0x000040-0x00729B | 29404 | ? |
+| 0x00729C-0x0072A3 | 8 | text: enter |
+| 0x0072A4-0x0072D3 | 56 | ? |
+| 0x0072D4-0x007393 | 168 | text: G:  R:  Reg:    Fls:    OTP:    Mac:    FID:    ERR:    BW ch Param Wrong   OK  BW capture Param Wrong  F:%d   Rx Param Setting Wrong  Tx Setting Wrong    R:%d,%d |
+| 0x007394-0x0074CF | 268 | ? |
+| 0x0074D0-0x0074DB | 12 | text: Secboot V0.6 |
+| 0x0074DC-0x007BA3 | 1664 | ? |
+| 0x007BA3 |  | fls: image0 body end |
+| 0x007BA4-0x007BE3 | 64 | fls: image1 header |
+| 0x007BE4 |  | fls: image1 body start |
+| 0x007BE4-0x024D9B | 119104 | ? |
+| 0x024D9C-0x02542B | 1792 | image: boot logo (compressed RLE + color index) |
+| 0x02542C-0x0255BB | 360 | text: enter main encrypt Upload FPGA firmware... It takes about 20 seconds. Upgrade failed! Please restart and try again. upgrade successful! menu_Init.. screenshot_init.. end lcd_set_pwm.. end fpga_all_reset.. WAVE_DUTY_CTRL = %x end gray_Init.. end ui_all_Init.. end cursor_Init.. end fpga_waveout_ctrl.. waveout_Init.. |
+| 0x0255BC-0x0255E7 | 44 | ? |
+| 0x0255E8-0x02568F | 160 | text: Exit OK CALIB FAILED start chB: %d chB done: %d ... |
+| 0x025690-0x0258EB | 636 | ? |
+| 0x0258EC-0x02593B | 76 | text: read maxmin1 error!!!!!   read maxmin2 Error error error!!!!!   Limit |
+| 0x02593C-0x04B44B | 153600 | 0x802E13C image: home screen |
+| 0x04B44C-0x04B455 | 10 | text: page: home |
+| 0x04B456-0x04BB13 | 2498 | ? |
+| 0x04BB14-0x04BBFD | 168 | image: measurement label background |
+| 0x04BBFE-0x04BBFF | 2 | padding |
+| 0x04BC00-0x04BC47 | 72 | text: Frq :   PKPK    Mea:    RMS AMP Duty ... |
+| 0x04BC48-0x04BC4B | 4 | padding |
+| 0x04BC4C-0x04BC89 | 58 | image |
+| 0x04BC8A-0x04BCAF | | image |
+| 0x04BCB0-0x04BCF7 | | image |
+| 0x04BCF8-0x04BD7B | 115 | text: view imgSel = %d  view imgIdx = %d  /   imgVal=%d Image view ... |
+| 0x04BD7C-0x04BEFF | 412 | ? |
+| 0x04BF00-0x04C0AF | 392 | text: sysParm.time_div = %d sysParm.fs = %d   fs*div*12 = %d ... |
+| 0x04C0B0-0x04C2B3 | 516 | ? |
+| 0x04C2B4-0x04D2CF | | multiple images |
+| 0x04D2D0-0x04D847 | 1291 | text: dmm uart init calib_keyCnt=%d key_cnt0=%d ... |
+| 0x04D848-0x04D88B | 57 | ? |
+| 0x04D88C-0x04F3A4 | | multiple images |
+| 0x04F3A4-0x04F45B | 152 | ? |
+| 0x04F45C-0x04FD1F | | multiple images |
+| 0x04FD20-0x05040F | 1256 | compressed image: siggen full screen frequency |
+| 0x050410-0x050703 | 708 | compressed image: siggen full screen on/off |
+| 0x050704-0x05159B | 3864 | compressed image: siggen window |
+| 0x05159C-0x0515B8 | 33 | text: -/1245789:;<<<<<<;:976431/-+)&%# |
+| 0x0515B9-0x0515FE | 191 | ? |
+| 0x0515FF-0x05168E | 151 | text: !#%&)+-/134679:;<<<<<<;:9875421/%   ON  OFF C:  1999999999+ ... |
+| 0x05168F-0x051690 | 2 | line ending 0x0D 0x0A |
+| 0x051691-0x052292 | 2079 | ? patterned data |
+| 0x052293-0x05397E | 6140 | ? |
+| 0x05397F-0x05398C | 14 | text: measure_len=%d |
+| 0x05398D-0x05399E | 15 | ? |
+| 0x05399F-0x05403B | 1088 | text: !"#$%&&'(())**++,,--...///00011122223333444455556666... |
+| 0x05403C-0x05403E | 3 | padding |
+| 0x05403F-0x057F7F | | multiple images |
+| 0x057F80-0x057F8B | 12 | text: X1  X10 X100 |
+| 0x057F8C-0x05803B | 180 | ? |
+| 0x05803C-0x05B68B | | multiple images |
+| 0x05B68C-0x05B84F | 515 | text:  AC      DC      10X     100X    1X  Auto ... |
+| 0x05B850-0x072D98 | 95234 | ? |
+| 0x072D99-0x072FE5 | 725 | text: Init done. CLK: %.3fMHz, mem_addr=%x ... |
+| 0x072FE6-0x073087 | 650 | ? |
+| 0x073DCB | | fls: image1 body end |
+
+
+
 ```
 Offset          Size    Notes
 0-63            64      fls: image0 header
